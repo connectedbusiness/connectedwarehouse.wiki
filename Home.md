@@ -12,9 +12,9 @@ Connected Warehouse is a free app available for download at the [iTunes App Stor
 ***
 
 
-* [Getting Started with Connected Warehouse](https://github.com/connectedbusiness/connectedwarehouse/wiki/1.-Getting-Started-with-Connected-Warehouse)
+* [Getting Started with Connected Warehouse](https://github.com/connectedbusiness/connectedwarehouse/wiki/01.-Getting-Started-with-Connected-Warehouse)
 
-* [Pick Items from the Inventory](https://github.com/connectedbusiness/connectedwarehouse/wiki/1.-Getting-Started-with-Connected-Warehouse)
+* [Pick Items from the Inventory](https://github.com/connectedbusiness/connectedwarehouse/wiki/02.-Pack-Items-from-Order-List)
 
 * Pack Items from Order List
 
