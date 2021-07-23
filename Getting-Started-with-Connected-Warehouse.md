@@ -1,0 +1,1 @@
+Configure Hardware for Connected Warehouse
