@@ -1,0 +1,1 @@
+Connected Warehouse makes it easy to receive, organize, and label incoming inventory from suppliers through the Receiving feature. This task is integrated into the Supplier and Inventory modules and actions performed are reflected in the system in real time.
