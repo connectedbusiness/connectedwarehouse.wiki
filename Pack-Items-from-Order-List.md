@@ -1,0 +1,1 @@
+The packing function in Connected Warehouse facilitates the Shipping processes that are integrated in Connected Business. Using this feature, you can assign orders to specific carrier boxes and generate labels for printing. The later feature requires a wi-fi printer that can be configured with Connected Warehouse.
