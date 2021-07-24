@@ -1,4 +1,4 @@
-**Connected Warehouse Online Documentation**
+## **Connected Warehouse Online Documentation**
 
 ***
 
