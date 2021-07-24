@@ -2,7 +2,7 @@
 
 ***
 
-[Connected Warehouse](http://www.connectedbusiness.com/warehouse) is a free warehousing application for the iOS. It is fully integrated with the Connected Business ecosystem and designed to streamline your supply chain, drive down warehousing costs, and improve your packing and shipping processes.
+[Connected Warehouse](https://connectedbusiness.com/t-erp-warehouse-and-fulfillment-management.aspx) is a free warehousing application for the iOS. It is fully integrated with the Connected Business ecosystem and designed to streamline your supply chain, drive down warehousing costs, and improve your packing and shipping processes.
 
 Using a handheld device or tablet, you can receive inventory from suppliers, pick items based on purchase orders and invoices, adjust the stock at physical stores, print shipping labels, and more.
 
